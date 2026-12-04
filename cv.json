@@ -182,8 +182,8 @@
           "tags": [
             "data"
           ],
-          "source": "CV 2025, tanpa angka",
-          "text": "Membangun proses pengolahan data (ETL) dari beberapa sumber untuk laporan manajemen, termasuk otomatisasi validasi dan transformasi data."
+          "source": "dari user 2026-12-04: Python + spreadsheet; SQL hanya penjajakan, tidak diklaim",
+          "text": "Membangun proses pengolahan data (ETL) dari beberapa sumber ke spreadsheet untuk laporan manajemen, termasuk validasi dan transformasi data dengan Python."
         },
         {
           "tags": [
