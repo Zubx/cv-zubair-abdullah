@@ -1,0 +1,96 @@
+/* One column, real text, standard headings: readable by ATS and printable to A4. */
+:root {
+  --ink: #1c2430;
+  --muted: #5a6573;
+  --line: #d9dee5;
+  --accent: #1f5f8b;
+  --bg: #f5f7fa;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 15px/1.55 "Segoe UI", Calibri, Arial, sans-serif;
+}
+
+a { color: var(--accent); }
+
+.tabs {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  justify-content: center;
+  padding: 10px;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+.tabs a {
+  padding: 6px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: var(--muted);
+}
+.tabs a[aria-current="page"] { background: var(--accent); color: #fff; }
+.tabs a:hover:not([aria-current]) { background: var(--bg); color: var(--ink); }
+.tabs .pdf { margin-left: 12px; border: 1px solid var(--accent); color: var(--accent); }
+
+.cv {
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 40px 48px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+h1 { margin: 0; font-size: 28px; letter-spacing: 0.2px; }
+.headline { margin: 2px 0 6px; font-size: 17px; color: var(--accent); font-weight: 600; }
+.contact { margin: 0; color: var(--muted); font-size: 14px; }
+
+h2 {
+  margin: 26px 0 10px;
+  padding-bottom: 4px;
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--accent);
+  border-bottom: 1px solid var(--line);
+}
+h3 { margin: 14px 0 0; font-size: 16px; }
+.meta { margin: 0 0 4px; color: var(--muted); font-size: 14px; }
+ul { margin: 4px 0 0; padding-left: 20px; }
+li { margin: 3px 0; }
+section p { margin: 6px 0; }
+
+.cards { display: grid; gap: 12px; margin-top: 16px; }
+.card {
+  display: block;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--ink);
+}
+.card:hover { border-color: var(--accent); }
+.card-label { display: block; font-weight: 600; color: var(--accent); }
+.card-head { color: var(--muted); font-size: 14px; }
+
+@media (max-width: 640px) {
+  .cv { margin: 0; padding: 24px 18px; border: 0; border-radius: 0; }
+}
+
+@page { size: A4; margin: 14mm 15mm; }
+
+@media print {
+  body { background: #fff; font-size: 10.5pt; line-height: 1.4; }
+  .tabs { display: none; }
+  .cv { max-width: none; margin: 0; padding: 0; border: 0; }
+  a { color: var(--ink); text-decoration: none; }
+  h2 { margin-top: 14pt; break-after: avoid; }
+  .job { break-inside: avoid; }
+}

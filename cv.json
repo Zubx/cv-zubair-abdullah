@@ -1,0 +1,303 @@
+{
+  "person": {
+    "name": "Zubair Abdullah",
+    "location": "Purwokerto, Banyumas, Jawa Tengah",
+    "email": "zubairabd21@gmail.com",
+    "phone": null,
+    "linkedin": "https://www.linkedin.com/in/zubair-abdullah-672749108"
+  },
+  "roles": {
+    "cs": {
+      "label": "Customer Support",
+      "headline": "Customer Support Lead | Customer Service Management",
+      "file": "customer-support.html",
+      "summary": "Berpengalaman memimpin divisi Customer Service untuk pemenuhan klaim garansi produk (tim 3 orang) dan menangani layanan pelanggan e-commerce. Terbiasa merapikan alur kerja, mencatat keluhan sebagai data untuk menekan masalah berulang, dan menjembatani pelanggan dengan tim teknis. Latar belakang data analysis dan website membantu menyusun laporan layanan yang bisa dipakai manajemen untuk mengambil keputusan.",
+      "skills": [
+        "Customer Service Management",
+        "Complaint Handling",
+        "Warranty Claims",
+        "Escalation & Ticketing",
+        "SLA (Service Level Agreement)",
+        "Team Training",
+        "Recruitment",
+        "Standard Operating Procedure (SOP)",
+        "Data Analysis",
+        "Google Sheets / Excel"
+      ]
+    },
+    "seo": {
+      "label": "SEO & Web",
+      "headline": "SEO Specialist | Web Developer (WordPress)",
+      "file": "seo.html",
+      "summary": "Web Developer & SEO untuk website software B2B (sistem IT Inventory kepabeanan). Memegang technical SEO, migrasi CMS, dan content SEO berbasis regulasi dengan sumber hukum primer. Dalam 28 hari hingga 19 Nov 2026, klik organik situs naik dari 90 menjadi 187 dan impresi dari 6.268 menjadi 12.973 dibanding 28 hari sebelumnya (Google Search Console).",
+      "skills": [
+        "Technical SEO",
+        "Google Search Console",
+        "WordPress Multisite",
+        "Beaver Builder",
+        "Yoast SEO",
+        "Redirect Mapping & Site Migration",
+        "Schema Markup (FAQPage)",
+        "Content SEO & Copywriting",
+        "Internal Linking",
+        "Google Analytics 4",
+        "Looker Studio"
+      ]
+    },
+    "data": {
+      "label": "Data & E-commerce",
+      "headline": "E-commerce Manager | Data Analyst",
+      "file": "data-ecommerce.html",
+      "summary": "Berpengalaman mengelola operasional e-commerce dan menganalisis data penjualan, iklan marketplace, serta layanan pelanggan. Membangun proses pengolahan data dari beberapa sumber untuk laporan manajemen, dan memakai data Google Search Console untuk menentukan prioritas kerja SEO.",
+      "skills": [
+        "Data Analysis",
+        "ETL",
+        "Google Sheets / Excel",
+        "Python",
+        "Google Colab",
+        "Looker Studio",
+        "E-commerce Management",
+        "Marketplace Ads (ROAS, GMV)",
+        "Inventory Management",
+        "Google Search Console",
+        "Reporting"
+      ]
+    }
+  },
+  "experience": [
+    {
+      "company": "PT Solusi Akselerasi Bisnis (BZone, sistem IT Inventory kepabeanan)",
+      "role": "Web Developer & SEO",
+      "location": "Remote",
+      "start": "Jul 2026",
+      "end": "Des 2026",
+      "bullets": [
+        {
+          "tags": [
+            "seo",
+            "data"
+          ],
+          "source": "GSC harian 1 Jul-30 Sep, export 2026-11-21",
+          "text": "Mengerjakan migrasi website dari Odoo Website ke WordPress Multisite (Beaver Builder) tanpa kehilangan visibilitas: rata-rata impresi harian 149 sebelum migrasi dan 185 dalam 5 minggu sesudahnya (Google Search Console)."
+        },
+        {
+          "tags": [
+            "seo"
+          ],
+          "source": "GSC export 2026-10-21 vs analisis 2026-11-09",
+          "text": "Memetakan dan memasang 33 redirect untuk URL lama pasca-migrasi; porsi impresi yang berakhir di halaman 404 turun dari 25% menjadi 1,7% pada pengukuran awal."
+        },
+        {
+          "tags": [
+            "seo"
+          ],
+          "source": "GSC 28 hari s.d. 19 Nov vs 28 hari sebelumnya, export 2026-11-21",
+          "text": "Menulis 2 artikel baru dan menulis ulang 6 artikel regulasi kepabeanan dengan sumber hukum primer (JDIH). Dua artikel baru mencapai 1.402 dan 1.087 impresi dalam 28 hari, di posisi rata-rata 4,0 dan 6,4."
+        },
+        {
+          "tags": [
+            "seo"
+          ],
+          "source": "GSC 28 hari s.d. 19 Nov vs 28 hari sebelumnya, export 2026-11-21",
+          "text": "Untuk kelompok query yang mengandung \"it inventory\", klik naik dari 0 menjadi 8 dan posisi rata-rata tertimbang dari 31,7 menjadi 18,9 (28 hari hingga 19 Nov 2026 vs 28 hari sebelumnya)."
+        },
+        {
+          "tags": [
+            "seo"
+          ],
+          "source": "GSC 28 hari s.d. 19 Nov vs 28 hari sebelumnya; title 27 Okt, homepage 5 Nov",
+          "text": "Mengganti title dan meta description halaman inti serta menerbitkan homepage baru; CTR homepage naik dari 7,8% menjadi 13,6% (28 hari, sebelum vs sesudah)."
+        },
+        {
+          "tags": [
+            "seo"
+          ],
+          "source": "rencana mingguan minggu 1, batch 27-30 Okt",
+          "text": "Menaikkan jumlah artikel yang menautkan halaman produk utama dari 1 menjadi 22 (internal linking) dan membersihkan 98 link internal yang dibungkus redirect Google Search dalam satu batch."
+        },
+        {
+          "tags": [
+            "seo"
+          ],
+          "source": "uji 5 URL + uji cache, 2026-11-06",
+          "text": "Menemukan masalah konfigurasi cache yang membuat homepage terkirim sebagai teks Markdown ke Googlebot, mengeskalasinya ke pemilik server, lalu menuntaskannya dengan uji di 5 URL dan uji cache poisoning."
+        },
+        {
+          "tags": [
+            "seo",
+            "cs"
+          ],
+          "source": "audit klaim vs proposal 2026-10-23",
+          "text": "Mengaudit klaim marketing di website terhadap kontrak penjualan dan menyelaraskan copy di 6 halaman pada hari yang sama, supaya janji di website tidak melebihi isi kontrak."
+        },
+        {
+          "tags": [
+            "seo",
+            "data"
+          ],
+          "source": "baseline Ishikawa 2026-10-23, rencana mingguan 2026-10-26",
+          "text": "Menetapkan baseline dan analisis akar masalah (diagram Ishikawa) untuk target keyword utama, lalu menyusun rencana kerja mingguan dan laporan rutin ke manajemen."
+        },
+        {
+          "tags": [
+            "data"
+          ],
+          "source": "analisis export GSC 9, 21, 30 Nov; spesifikasi dashboard 2026-11-30",
+          "text": "Mengolah export Google Search Console (query, halaman, periode pembanding) menjadi analisis prioritas kerja, dan menyusun spesifikasi dashboard Looker Studio untuk laporan hasil."
+        }
+      ]
+    },
+    {
+      "company": "PT Guna Karya Hidup",
+      "role": "E-commerce Manager | Data Analyst | Customer Service Head",
+      "location": "Surabaya",
+      "start": "Jan 2021",
+      "end": "Agu 2026",
+      "bullets": [
+        {
+          "tags": [
+            "cs"
+          ],
+          "source": "career/profile.md (dari user 2026-12-02)",
+          "text": "Memimpin divisi Customer Service untuk pemenuhan klaim garansi alat pertukangan, membawahi 3 orang (1 teknisi servis dan 2 frontliner)."
+        },
+        {
+          "tags": [
+            "cs"
+          ],
+          "source": "CV 2025, tanpa angka",
+          "text": "Melatih dan mendampingi tim dalam menangani keluhan, serta menjaga standar layanan dan waktu respons yang konsisten."
+        },
+        {
+          "tags": [
+            "cs",
+            "data"
+          ],
+          "source": "CV 2025, tanpa angka",
+          "text": "Menganalisis feedback dan keluhan pelanggan untuk menemukan pola masalah berulang dan menekannya lewat perbaikan proses."
+        },
+        {
+          "tags": [
+            "data"
+          ],
+          "source": "CV 2025, tanpa angka",
+          "text": "Membangun proses pengolahan data (ETL) dari beberapa sumber untuk laporan manajemen, termasuk otomatisasi validasi dan transformasi data."
+        },
+        {
+          "tags": [
+            "data"
+          ],
+          "source": "dari user 2026-12-04",
+          "text": "Menulis skrip Python untuk mengambil data dari API Jubelio (platform omnichannel e-commerce) dan memasukkannya ke spreadsheet untuk analisis."
+        },
+        {
+          "tags": [
+            "data"
+          ],
+          "source": "dari user 2026-12-04",
+          "text": "Membuat laporan revenue bulanan (MoM) dan kuartalan di Looker Studio untuk manajemen."
+        },
+        {
+          "tags": [
+            "data"
+          ],
+          "source": "CV 2025, tanpa angka",
+          "text": "Mengelola katalog dan stok produk e-commerce serta proses pengiriman untuk menekan kehabisan stok dan keterlambatan."
+        },
+        {
+          "tags": [
+            "data",
+            "seo"
+          ],
+          "source": "CV 2025, tanpa angka",
+          "text": "Menjalankan kampanye iklan marketplace berbasis data (ROAS, GMV) dan mengoptimasi halaman produk lewat SEO, perbaikan navigasi, dan A/B testing."
+        },
+        {
+          "tags": [
+            "data"
+          ],
+          "source": "CV 2025, tanpa angka",
+          "text": "Menganalisis data penjualan dan interaksi pelanggan untuk menyusun strategi pemasaran yang tertarget."
+        },
+        {
+          "tags": [
+            "all"
+          ],
+          "source": "CV 2025, tanpa angka",
+          "text": "Merapikan alur kerja administrasi tim agar tugas selesai lebih cepat dan tidak bergantung pada satu orang."
+        }
+      ]
+    },
+    {
+      "company": "PT Guna Karya Hidup",
+      "role": "Human Resources Staff",
+      "location": "Tangerang",
+      "start": "Sep 2020",
+      "end": "Jan 2021",
+      "bullets": [
+        {
+          "tags": [
+            "all"
+          ],
+          "source": "CV 2025, tanpa angka",
+          "text": "Mendigitalkan kebijakan dan SOP perusahaan ke platform internal agar mudah diakses karyawan."
+        },
+        {
+          "tags": [
+            "all"
+          ],
+          "source": "CV 2025, tanpa angka",
+          "text": "Menjalankan siklus rekrutmen: posting lowongan, screening kandidat, dan penjadwalan interview."
+        },
+        {
+          "tags": [
+            "all"
+          ],
+          "source": "CV 2025, tanpa angka",
+          "text": "Mengelola administrasi HR: absensi, data karyawan, dan laporan HR."
+        }
+      ]
+    },
+    {
+      "company": "K&I International",
+      "role": "Purchasing & Local Sales",
+      "location": "Cikopo, Purwakarta",
+      "start": "Nov 2017",
+      "end": "Des 2018",
+      "bullets": [
+        {
+          "tags": [
+            "data"
+          ],
+          "source": "CV 2025, tanpa angka",
+          "text": "Membuat sistem berbasis spreadsheet untuk melacak dan menganalisis pola pembelian pelanggan sebagai dasar sourcing bahan baku."
+        },
+        {
+          "tags": [
+            "all"
+          ],
+          "source": "CV 2025, tanpa angka",
+          "text": "Berkoordinasi lintas fungsi dengan supplier dan tim internal menggunakan bahasa Inggris sebagai bahasa kerja harian di perusahaan asing."
+        },
+        {
+          "tags": [
+            "all"
+          ],
+          "source": "CV 2025, tanpa angka",
+          "text": "Bernegosiasi dengan vendor lokal dan menyelaraskan forecast penjualan dengan perencanaan persediaan."
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "S1 Kehutanan (Bachelor of Forestry)",
+      "school": "Institut Pertanian Bogor (IPB University)",
+      "year": "2017"
+    }
+  ],
+  "languages": [
+    "Bahasa Indonesia (native)",
+    "English (bahasa kerja harian di perusahaan asing, 2017-2018)"
+  ]
+}
